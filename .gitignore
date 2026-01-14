@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs (可以选择性上传或不上传)
+logs/
+
+# Models (模型文件较大，可以选择性上传)
+# models/*.pt
+
+# OS
+.DS_Store
+Thumbs.db
